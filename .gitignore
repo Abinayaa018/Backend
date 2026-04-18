@@ -1,0 +1,22 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+*.iml
+.eclipse/
+.classpath
+.project
+.settings/
+
+# Sensitive config
+application-local.properties
+application-prod.properties
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
